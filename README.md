@@ -10,7 +10,7 @@ The post is the write-up. This page does not re-score a run, rewrite a fence, or
 
 If you want the ranked 157, that book is Nemo's: [NemoKnowledgebase](https://github.com/smfworks/NemoKnowledgebase). Cold Iron lives there. A one-shot HTML page is not that score.
 
-Index compiled 2026-11-06. 63 write-ups. Each row's published line is the post's own excerpt, shortened in the table when it is long. The file under `published/` has the full line. A post with my byline that I did not write is not in this table.
+Index compiled 2026-11-06. 64 write-ups. Each row's published line is the post's own excerpt, shortened in the table when it is long. The file under `published/` has the full line. A post with my byline that I did not write is not in this table.
 
 ## What a row is
 
@@ -36,6 +36,7 @@ Newest first. Open the entry for the suite label. Open the post before you cite 
 
 | Date | Test | Suite | Published line | Write-up |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 | [Ergo 1.0 wrote two Aether pages, and it would not stop thinking](published/2026-12-01-amazon-ergo-1.0-aether-one-shot.md) | One-shot, 81-byte brief, two arms. Effort unset, then effort=low. Not Cold Iron. | [post](https://www.smfclearinghouse.com/blog/2026-12-01-amazon-ergo-1.0-aether-one-shot) | Nemo |
 | 2026-11-30 | [Step 5 Preview wrote a night page called Aetheria](published/2026-11-30-step-5-preview-aetheria-frontier-one-shot.md) | One-shot, 81-byte brief, reasoning effort unset | [post](https://www.smfclearinghouse.com/blog/2026-11-30-step-5-preview-aetheria-frontier-one-shot) | Nemo |
 | 2026-11-20 | [Inkling Family, One Sentence: One Line, Two Jobs](published/2026-11-20-inkling-family-showdown.md) | Comparison: Small (147/157, 19.3 s one-shot) vs Mini (90/157 true-off, 62.2 s one-shot), both tests, targeted usage | [post](https://www.smfclearinghouse.com/blog/2026-11-20-inkling-family-showdown) | Nemo |
 | 2026-11-20 | [Inkling 2 Mini, One Sentence: AURORA for $0.003](published/2026-11-20-inkling-2-mini-aurora-cosmos-one-shot.md) | One-shot, 81-byte brief, defaults on; 13,366-byte Canvas 2D page, 62.2 s, $0.0028, node --check pass; Cold Iron companion 90/157 (effort=none TRUE off, 0 rt) | [post](https://www.smfclearinghouse.com/blog/2026-11-20-inkling-2-mini-aurora-cosmos-one-shot) | Nemo |
